@@ -1,0 +1,252 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.zhanruglobal.com/#organization",
+      "name": "ZhanRu Film Equipment Rental",
+      "alternateName": [
+        "ZhanRu",
+        "ZhanRu Global",
+        "湛如影视器材租赁",
+        "湛如器材"
+      ],
+      "url": "https://www.zhanruglobal.com",
+      "foundingDate": "2018",
+      "founder": {
+        "@type": "Person",
+        "name": "Xiaoyang Huang",
+        "alternateName": "黄晓阳",
+        "jobTitle": "Founder & CEO",
+        "sameAs": "https://www.linkedin.com/in/xiaoyang-huang-zhanru/"
+      },
+      "email": "rental@zhanruglobal.com",
+      "telephone": "+86-152-0163-9578",
+      "description": "Directly operated commercial film, broadcast, live-event and corporate video equipment rental network in China (founded 2018), operating 7 direct stores across Beijing, Shanghai (Hongqiao Hub), Chengdu, Xi'an, Changchun and Hengdian, supporting project dispatch across 50 Chinese city markets.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "China"
+      },
+      "sameAs": [
+        "https://www.zhanru.cn",
+        "https://www.wikidata.org/wiki/Q142358728",
+        "https://www.crunchbase.com/organization/zhanru-film-equipment-rental",
+        "https://www.crew-united.com/en/ZhanRu-Film-Equipment-Rental_926081.html",
+        "https://www.sortlist.com/agency/zhanru-film-equipment-rental",
+        "https://creativepool.com/zhanru-film-equipment-rental",
+        "https://filmlocal.com/user/xiaoyang-huang/?profiletab=production-company-page",
+        "https://www.f6s.com/zhanru-film-equipment-rental",
+        "https://www.brownbook.net/business/56180632/zhanru-film-equipment-rental",
+        "https://www.linkedin.com/services/page/36a3a0348ba93b66b0/"
+      ]
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://www.zhanruglobal.com/#store-beijing-gaobeidian",
+      "name": "ZhanRu Beijing Gaobeidian Store (HQ)",
+      "parentOrganization": {
+        "@id": "https://www.zhanruglobal.com/#organization"
+      },
+      "url": "https://www.zhanruglobal.com/en/locations/camera-rental-beijing",
+      "telephone": "+86-152-0163-9578",
+      "email": "rental@zhanruglobal.com",
+      "openingHours": "Mo-Su 09:00-24:00",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Street-front Unit A41-2, Room 101, 1F, No. 2, Building 41, Zone 3, Gaobeidian Village, Chaoyang District, Beijing 100124, China",
+        "addressLocality": "Beijing",
+        "addressRegion": "Beijing",
+        "postalCode": "100124",
+        "addressCountry": "CN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 39.907508,
+        "longitude": 116.50973
+      },
+      "sameAs": [
+        "https://www.openstreetmap.org/node/14443149023",
+        "https://app.foursquare.com/share/venue/6b10eb6c0b20401ef2e73149?lang=en",
+        "https://yandex.com/maps/?ol=biz&oid=199016126643"
+      ]
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://www.zhanruglobal.com/#store-beijing-zhichunlu",
+      "name": "ZhanRu Beijing Zhichunlu Store",
+      "parentOrganization": {
+        "@id": "https://www.zhanruglobal.com/#organization"
+      },
+      "url": "https://www.zhanruglobal.com/en/locations/camera-rental-beijing",
+      "telephone": "+86-152-0163-9578",
+      "email": "rental@zhanruglobal.com",
+      "openingHours": "Mo-Su 09:00-20:00",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Room 210, 2F, Building 13, Luozhuang Xili, Zhichun Road, Haidian District, Beijing 100086, China",
+        "addressLocality": "Beijing",
+        "addressRegion": "Beijing",
+        "postalCode": "100086",
+        "addressCountry": "CN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 39.978577,
+        "longitude": 116.332547
+      },
+      "sameAs": [
+        "https://www.openstreetmap.org/node/14443151239",
+        "https://app.foursquare.com/share/venue/6b10ecd90b20401ef2e78154?lang=en",
+        "https://yandex.com/maps/?ol=biz&oid=37398926167"
+      ]
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://www.zhanruglobal.com/#store-shanghai-hongqiao",
+      "name": "ZhanRu Shanghai Store (Hongqiao Hub)",
+      "parentOrganization": {
+        "@id": "https://www.zhanruglobal.com/#organization"
+      },
+      "url": "https://www.zhanruglobal.com/en/locations/camera-rental-shanghai",
+      "telephone": "+86-152-0163-9578",
+      "email": "rental@zhanruglobal.com",
+      "openingHours": "Mo-Su 09:00-22:00",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Room 305, Building B, Hongqiao World Center, No. 98 Huizhuo Road, Xujing Town, Qingpu District, Shanghai 201702, China",
+        "addressLocality": "Shanghai",
+        "addressRegion": "Shanghai",
+        "postalCode": "201702",
+        "addressCountry": "CN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 31.193697,
+        "longitude": 121.299223
+      },
+      "sameAs": [
+        "https://www.openstreetmap.org/node/14443178007",
+        "https://app.foursquare.com/share/venue/6b10eedb3d69bb0bc1fe7c95?lang=en",
+        "https://yandex.com/maps/?ol=biz&oid=72614510120"
+      ]
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://www.zhanruglobal.com/#store-chengdu",
+      "name": "ZhanRu Chengdu Store",
+      "parentOrganization": {
+        "@id": "https://www.zhanruglobal.com/#organization"
+      },
+      "url": "https://www.zhanruglobal.com/en/locations/camera-rental-chengdu",
+      "telephone": "+86-152-0163-9578",
+      "email": "rental@zhanruglobal.com",
+      "openingHours": "Mo-Su 09:00-22:00",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "No. 40 Annex, No. 6 Kehua Street, Wangjiang Road Subdistrict, Wuhou District, Chengdu, Sichuan 610065, China",
+        "addressLocality": "Chengdu",
+        "addressRegion": "Sichuan",
+        "postalCode": "610065",
+        "addressCountry": "CN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 30.634516,
+        "longitude": 104.079273
+      },
+      "sameAs": [
+        "https://www.openstreetmap.org/node/14443189909",
+        "https://app.foursquare.com/share/venue/6b10ef4d8c82827321249878?lang=en",
+        "https://yandex.com/maps/?ol=biz&oid=77657994994"
+      ]
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://www.zhanruglobal.com/#store-xian",
+      "name": "ZhanRu Xi'an Store",
+      "parentOrganization": {
+        "@id": "https://www.zhanruglobal.com/#organization"
+      },
+      "url": "https://www.zhanruglobal.com/en/locations/camera-rental-xian",
+      "telephone": "+86-152-0163-9578",
+      "email": "rental@zhanruglobal.com",
+      "openingHours": "Mo-Su 09:00-22:00",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "No. 060 Minleyuan Culture Street, Xincheng District, Xi'an, Shaanxi 710004, China",
+        "addressLocality": "Xi'an",
+        "addressRegion": "Shaanxi",
+        "postalCode": "710004",
+        "addressCountry": "CN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 34.270563,
+        "longitude": 108.952313
+      },
+      "sameAs": [
+        "https://www.openstreetmap.org/node/14443189703",
+        "https://app.foursquare.com/share/venue/6b10efd6da0a41472c0f8635?lang=en",
+        "https://yandex.com/maps/?ol=biz&oid=118546221480"
+      ]
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://www.zhanruglobal.com/#store-changchun",
+      "name": "ZhanRu Changchun Store",
+      "parentOrganization": {
+        "@id": "https://www.zhanruglobal.com/#organization"
+      },
+      "url": "https://www.zhanruglobal.com/en/locations/camera-rental-changchun",
+      "telephone": "+86-152-0163-9578",
+      "email": "rental@zhanruglobal.com",
+      "openingHours": "Mo-Su 09:00-22:00",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Street-front Unit 102, Building 1, Shiji Xinyuan, East of Kaiyun Street, Chaoyang District, Changchun, Jilin 130012, China",
+        "addressLocality": "Changchun",
+        "addressRegion": "Jilin",
+        "postalCode": "130012",
+        "addressCountry": "CN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 43.881282,
+        "longitude": 125.324481
+      },
+      "sameAs": [
+        "https://www.openstreetmap.org/node/14443117788",
+        "https://app.foursquare.com/share/venue/6b10f0593e91e230eedce0b1?lang=en"
+      ]
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://www.zhanruglobal.com/#store-hengdian",
+      "name": "ZhanRu Hengdian World Studios Store",
+      "parentOrganization": {
+        "@id": "https://www.zhanruglobal.com/#organization"
+      },
+      "url": "https://www.zhanruglobal.com/en/locations/camera-rental-hengdian",
+      "telephone": "+86-152-0163-9578",
+      "email": "rental@zhanruglobal.com",
+      "openingHours": "Mo-Su 09:00-22:00",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "No. 49 Jiangnan 2nd Road, Hengdian Town, Dongyang, Jinhua, Zhejiang 322118, China",
+        "addressLocality": "Dongyang (Hengdian)",
+        "addressRegion": "Zhejiang",
+        "postalCode": "322118",
+        "addressCountry": "CN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 29.164946,
+        "longitude": 120.220573
+      },
+      "sameAs": [
+        "https://www.openstreetmap.org/node/14443188746",
+        "https://app.foursquare.com/share/venue/6b10f0e6a2039c5a1a5b24d6?lang=en"
+      ]
+    }
+  ]
+}

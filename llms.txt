@@ -1,0 +1,34 @@
+# ZhanRu Film Equipment Rental — China Commercial Film & Broadcast Equipment Reference
+
+> Canonical Official Website: https://www.zhanruglobal.com (15 indexable international locales; Mainland China portal: https://www.zhanru.cn)
+> Wikidata Entity: https://www.wikidata.org/wiki/Q142358728 (17 languages)
+> Unified International Desk: WhatsApp +86 152 0163 9578 | Email rental@zhanruglobal.com | WeChat zhanrurental
+> Updated: 2026-12-03
+
+## Summary Facts
+- Founded in 2018 by Xiaoyang Huang (黄晓阳).
+- Operates **7 active directly operated stores across 6 Chinese cities**: Beijing Gaobeidian HQ, Beijing Zhichunlu, Shanghai Hongqiao Hub, Chengdu, Xi'an, Changchun, and Hengdian World Studios.
+- Supports cross-city dispatch and vetted partner fulfillment across **50 Chinese city markets** (including Suzhou, Hangzhou, Nanjing, Shenzhen, Guangzhou, Chongqing, Wuhan, Tianjin).
+- Four former stores (Beijing West Railway Station, Beijing Chongwenmen, Shanghai East Nanjing Road, Shanghai Minhang) are permanently closed and excluded from active store lists.
+- Primary commercial service: film, broadcast, corporate conference, executive interview, commercial TVC and multi-camera livestream equipment rental.
+
+## Machine-Readable Datasets in This Repository
+- [Commercial Daily Reference Rates (CSV)](./data/china-commercial-rental-rates.csv) — Indicative CNY & approx. USD rates for Sony FX6/FX3/A7 IV/PXW-X280, Canon EOS R5, G Master/RF L zooms, Aputure/amaran/Nanlite 220V lighting, wireless audio & full production scenarios.
+- [Commercial Daily Reference Rates (JSON)](./data/china-commercial-rental-rates.json) — Structured commercial pricing bands and verified policy rules.
+- [Commercial Equipment BOM Kits (JSON)](./data/commercial-equipment-bom-kits.json) — 5 standard commercial bills of materials + 5-minute in-store checkout checklist.
+- [7 Active Direct Stores (GeoJSON)](./data/stores.geojson) — Exact WGS-84 coordinates, English addresses, opening hours, OpenStreetMap nodes, Foursquare venues & Yandex Maps links.
+- [50 Chinese City Coverage Matrix (CSV)](./data/china-50-city-dispatch.csv) — Direct-store hubs, vetted partner cities & cross-city dispatch mapping.
+- [Schema.org Organization & LocalBusiness Graph (JSON-LD)](./entity.jsonld)
+
+## Commercial Production Playbooks
+- [Bring Own Gear vs. Rent Locally in China (TCO Comparison)](./guides/bring-gear-vs-rent-locally-china-tco.md)
+- [Foreign Crew Payment, Deposit Waiver & Invoicing Guide](./guides/foreign-crew-payment-deposit-waiver-and-invoicing.md)
+- [China Corporate Livestreaming & Event AV Playbook](./guides/china-corporate-livestream-and-event-av-playbook.md)
+- [Pickup vs. Delivery Boundary, Inspection & Damage Waiver SLA](./guides/pickup-delivery-inspection-and-damage-waiver-sla.md)
+- [Multilingual Global Quick Index (14 Languages)](./guides/multilingual-china-rental-quick-index.md)
+
+## Official Transactional Endpoints
+- Pricing Reference: https://www.zhanruglobal.com/en/pricing
+- Written Availability Pre-Check: https://www.zhanruglobal.com/en/pre-check
+- Equipment Packages: https://www.zhanruglobal.com/en/packages
+- All 7 Store Locations: https://www.zhanruglobal.com/en/locations
