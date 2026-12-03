@@ -1,0 +1,30 @@
+record_type,category,item_or_scenario,indicative_cny_per_day,approx_usd_per_day,typical_commercial_use,canonical_pricing_url
+scenario_budget,Production Scenario Package,Corporate Conference & Event Coverage,CNY 150 - 400,~USD $21 - $56,"Single or dual camera bodies (Sony A7 IV / FX3 / PXW-X280), 24-70mm & 70-200mm zooms, fluid-head tripods and venue audio capture",https://www.zhanruglobal.com/en/pricing
+scenario_budget,Production Scenario Package,Executive & Documentary Interview,CNY 150 - 550,~USD $21 - $77,"Sony FX3/FX6 or A7 IV, Aputure 300x/200x LED key/fill lighting, Sony UWP-D21 / DJI Mic 2 wireless audio and optional 20-inch teleprompter",https://www.zhanruglobal.com/en/pricing
+scenario_budget,Production Scenario Package,Full Two-Camera Sony FX3 Commercial Interview / Crew Package,"CNY 800 - 1,400",~USD $112 - $196,Two Sony FX3 bodies + G Master zooms + 3-point Aputure/amaran LED lighting + dual wireless mics + fluid-head tripods & power,https://www.zhanruglobal.com/en/pricing
+scenario_budget,Production Scenario Package,Multi-Camera Corporate Livestreaming,"CNY 200 - 1,200 (large sets CNY 3,000+)",~USD $28 - $168 (large sets ~$420+),"Sony FX3 / A7 IV / PXW-X280 bodies, video switcher/capture, Aputure LED lighting, Philips PA speakers and Huahuo H9 multi-SIM 5G bonding router",https://www.zhanruglobal.com/en/pricing
+scenario_budget,Production Scenario Package,"Commercial, Factory PV & Brand Promo Film","CNY 200 - 1,500+ (full cinema sets CNY 3,000+)",~USD $28 - $210+ (full sets ~$420+),"Sony FX6 / FX3 cinema packages, G Master / Canon RF L zooms, high-output Aputure 600x Pro / 600d Pro lighting, DJI SDR / Vaxis wireless monitoring",https://www.zhanruglobal.com/en/pricing
+single_item,Cinema & Broadcast Cameras,Sony A7 III (A7M3),~CNY 50,~$7,Budget full-frame stills & B-cam coverage,https://www.zhanruglobal.com/en/pricing
+single_item,Cinema & Broadcast Cameras,Sony A7 IV (A7M4),~CNY 100,~$14,Primary hybrid corporate photo/video & multi-cam livestream body,https://www.zhanruglobal.com/en/pricing
+single_item,Cinema & Broadcast Cameras,Sony PXW-FS5 / PXW-X280,~CNY 100 - 150,~$14 - $21,"Long-form corporate summit, conference & broadcast camcorder recording",https://www.zhanruglobal.com/en/pricing
+single_item,Cinema & Broadcast Cameras,Canon EOS R5,~CNY 200,~$28,"High-resolution commercial stills, portraits & 4K/8K hybrid shoots",https://www.zhanruglobal.com/en/pricing
+single_item,Cinema & Broadcast Cameras,Sony FX3,~CNY 200,~$28,"Workhorse compact cinema body for commercials, interviews & documentaries",https://www.zhanruglobal.com/en/pricing
+single_item,Cinema & Broadcast Cameras,Sony FX6,~CNY 150 - 300,~$21 - $42,"Built-in electronic ND & SDI documentary, broadcast & commercial cinema unit",https://www.zhanruglobal.com/en/pricing
+single_item,Commercial Lenses,Sony FE 24-105mm F4 G OSS,~CNY 80,~$11,Versatile documentary & single-lens corporate run-and-gun zoom,https://www.zhanruglobal.com/en/pricing
+single_item,Commercial Lenses,Sony FE 24-70mm F2.8 GM,~CNY 100,~$14,"Primary workhorse zoom for executive interviews, events & promos",https://www.zhanruglobal.com/en/pricing
+single_item,Commercial Lenses,Sony FE 70-200mm F2.8 GM,~CNY 100,~$14,"Conference stage close-ups, keynotes & interview telephoto compression",https://www.zhanruglobal.com/en/pricing
+single_item,Commercial Lenses,Sony FE 16-35mm F2.8 GM,~CNY 100,~$14,"Wide architectural, factory floor, gimbal & venue establishing shots",https://www.zhanruglobal.com/en/pricing
+single_item,Commercial Lenses,Canon RF 24-105mm F4 L,~CNY 100,~$14,Standard Canon RF event & corporate zoom,https://www.zhanruglobal.com/en/pricing
+single_item,Commercial Lenses,Sony FE 100-400mm GM / Canon RF 100-500mm L,~CNY 150,~$21,"Large hall keynote stages, arenas & long-throw commercial coverage",https://www.zhanruglobal.com/en/pricing
+single_item,220V Commercial LED Lighting,Nanlite PavoTube 15C / 15X,~CNY 50,~$7,"Accent fill, practical highlights & compact set color styling",https://www.zhanruglobal.com/en/pricing
+single_item,220V Commercial LED Lighting,Nanlite PavoTube 30C / 30X,~CNY 80,~$11,4-foot tube key/rim light for commercials & executive backgrounds,https://www.zhanruglobal.com/en/pricing
+single_item,220V Commercial LED Lighting,Aputure 200d / 200x,~CNY 80,~$11,Compact indoor talking-head & office interview key light,https://www.zhanruglobal.com/en/pricing
+single_item,220V Commercial LED Lighting,Aputure LS 300x,~CNY 100,~$14,Most-rented bi-color COB fixture for corporate interviews & studio setups,https://www.zhanruglobal.com/en/pricing
+single_item,220V Commercial LED Lighting,amaran 300c RGBWW,~CNY 80 - 150,~$11 - $21,Full-color RGBWW creative lighting for brand videos & studio sets,https://www.zhanruglobal.com/en/pricing
+single_item,220V Commercial LED Lighting,Aputure LS 600x Pro / 600d Pro,~CNY 200,~$28,High-output bi-color / daylight key for commercials & large halls,https://www.zhanruglobal.com/en/pricing
+single_item,"Audio, Support & Live Event",Two-Way Crew Walkie-Talkies,~CNY 10,~$1.5,Multi-crew commercial set & corporate event floor coordination,https://www.zhanruglobal.com/en/pricing
+single_item,"Audio, Support & Live Event",Fluid-Head Video Tripod (FB VSA18 / TERIS N6T-Q),~CNY 30,~$4,Stable fluid-head camera support for interviews and conference stages,https://www.zhanruglobal.com/en/pricing
+single_item,"Audio, Support & Live Event",DJI RS 4 / RS 3 Gimbal,~CNY 50,~$7,Motorized stabilization for Sony FX3 / A7 IV commercial payloads,https://www.zhanruglobal.com/en/pricing
+single_item,"Audio, Support & Live Event",DJI Mic 2 (2-TX + 1-RX),~CNY 60,~$8,Dual-person wireless lavalier recording with onboard 32-bit float backup,https://www.zhanruglobal.com/en/pricing
+single_item,"Audio, Support & Live Event",DJI RS 5 Gimbal,~CNY 80,~$11,Updated stabilization rig for mobile commercial & event production,https://www.zhanruglobal.com/en/pricing
+single_item,"Audio, Support & Live Event",DJI Mic 3 (2-TX + 1-RX),~CNY 60 - 100,~$8 - $14,Compact wireless audio kit for interviews & corporate events,https://www.zhanruglobal.com/en/pricing

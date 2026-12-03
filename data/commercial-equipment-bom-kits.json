@@ -1,0 +1,204 @@
+{
+  "schema": "zhanru-commercial-bom-kits-v1",
+  "updatedAt": "2026-12-03",
+  "canonicalSource": "https://www.zhanruglobal.com/en/packages",
+  "note": "Standard commercial Bills of Materials (BOM) derived from real multi-camera corporate interviews, summits, livestreams and commercial productions across ZhanRu's 7 directly operated China stores. Final kit configuration, accessories and availability are confirmed in writing per project.",
+  "kits": [
+    {
+      "id": "two-camera-executive-interview",
+      "name": "Two-Camera Corporate & Executive Interview Package",
+      "indicativeBudgetCnyPerDay": "CNY 800 - 1,400 (~USD $112 - $196)",
+      "targetUse": [
+        "C-suite & executive interviews",
+        "Factory & R&D expert talking heads",
+        "Indoor documentary interviews"
+      ],
+      "bom": {
+        "cameras": [
+          "2x Sony FX3 (or Sony FX6 A-cam + FX3 B-cam)"
+        ],
+        "lenses": [
+          "Sony FE 24-70mm F2.8 GM (wide/medium A-cam)",
+          "Sony FE 70-200mm F2.8 GM (tight B-cam)"
+        ],
+        "lighting220V": [
+          "Aputure LS 300x or 600x Pro (key with softbox)",
+          "Aputure 200x or amaran 300c (fill/hair)",
+          "Nanlite PavoTube 15X/30X (background accent)"
+        ],
+        "audio": [
+          "Sony UWP-D21 UHF wireless lavalier system (or DJI Mic 2 / RØDE Wireless PRO dual-channel backup)"
+        ],
+        "monitoringAndPrompting": [
+          "Vaxis Atom A5 or DJI Wireless Monitor",
+          "Optional 20-inch Teleprompter + Laptop"
+        ],
+        "support": [
+          "2x FB VSA18 or TERIS N6T-Q fluid-head tripods",
+          "Media cards, batteries & AC continuous power confirmed at checkout"
+        ]
+      },
+      "preShootChecklist": [
+        "Confirm speaker count, seated vs standing framing and room ceiling height",
+        "Verify daylight window control and 220V wall socket distance",
+        "Confirm whether teleprompter script is bilingual or English-only",
+        "Verify matching codec, frame rate (25fps for China 50Hz lighting anti-flicker) and LUT"
+      ]
+    },
+    {
+      "id": "four-camera-roundtable-podcast",
+      "name": "Four-Camera Roundtable, Panel & Podcast Package",
+      "indicativeBudgetCnyPerDay": "Quote on request (tiered multi-item discount)",
+      "targetUse": [
+        "Multi-guest executive panels",
+        "B2B video podcasts",
+        "Recurring corporate training series"
+      ],
+      "bom": {
+        "cameras": [
+          "4x matched Sony FX3 or Sony A7 IV bodies"
+        ],
+        "lenses": [
+          "2x Sony FE 24-70mm F2.8 GM",
+          "2x Sony FE 70-200mm F2.8 GM"
+        ],
+        "lighting220V": [
+          "2x Aputure LS 300x / 600x Pro key/fill",
+          "Nanlite PavoTube 30X/15X practical accents"
+        ],
+        "audio": [
+          "Multi-channel Sony UWP-D21 UHF / DJI Mic 2 / RØDE Wireless PRO kits with independent backup"
+        ],
+        "monitoring": [
+          "55-inch client display or DJI/Vaxis multiview monitoring"
+        ],
+        "support": [
+          "4x fluid-head tripods",
+          "Continuous AC power adapters & matched high-capacity media"
+        ]
+      },
+      "preShootChecklist": [
+        "Map seating chart and camera eyelines before lighting rigging",
+        "Lock continuous recording duration (heat & AC power plan)",
+        "Confirm isolated multi-track audio vs mixed scratch track requirement"
+      ]
+    },
+    {
+      "id": "conference-summit-recording",
+      "name": "Full-Day Corporate Conference & Summit Recording Package",
+      "indicativeBudgetCnyPerDay": "CNY 150 - 400 base; full multi-cam AV quoted per hall",
+      "targetUse": [
+        "Annual corporate summits",
+        "Medical & industry symposiums",
+        "Keynote stage archival"
+      ],
+      "bom": {
+        "cameras": [
+          "Sony PXW-X280 / PXW-FS5 broadcast camcorders or dual Sony FX6/FX3/A7 IV"
+        ],
+        "lenses": [
+          "Sony FE 70-200mm F2.8 GM or 100-400mm GM (rear-of-hall speaker close-up)",
+          "Sony FE 24-70mm F2.8 GM (wide stage + LED wall)"
+        ],
+        "audioAndPA": [
+          "Venue FOH desk line feed + camera backup",
+          "Optional Philips 12\" / 15\" Active PA Speakers for breakout rooms",
+          "Two-way crew walkie-talkies"
+        ],
+        "support": [
+          "Heavy fluid-head video tripods",
+          "Continuous AC power + spare batteries & dual-slot media backup"
+        ]
+      },
+      "preShootChecklist": [
+        "Confirm throw distance from camera riser to stage lectern",
+        "Confirm whether presentation slides (PPT/Keynote) require clean HDMI/SDI capture",
+        "Verify house sound console output type (XLR balanced line vs mic level) & cable run length"
+      ]
+    },
+    {
+      "id": "multi-cam-corporate-livestream",
+      "name": "Multi-Camera Corporate & Field Livestreaming Package",
+      "indicativeBudgetCnyPerDay": "CNY 200 - 1,200 (large sets CNY 3,000+)",
+      "targetUse": [
+        "Product launches",
+        "China-to-global-HQ corporate townhalls",
+        "Factory & outdoor brand livestreams"
+      ],
+      "bom": {
+        "cameras": [
+          "2x-3x Sony FX3 / A7 IV / PXW-X280 matched feeds"
+        ],
+        "lenses": [
+          "Sony FE 16-35mm F2.8 GM",
+          "Sony FE 24-70mm F2.8 GM",
+          "Sony FE 70-200mm F2.8 GM"
+        ],
+        "transmissionAndBonding": [
+          "Huahuo H9 Multi-SIM 5G Bonding Router (multi-carrier redundancy)",
+          "DJI SDR Transmission / DJI Wireless Monitor",
+          "Video switcher / capture workflow"
+        ],
+        "lightingAndPower": [
+          "Aputure LS 300x / amaran 300c",
+          "EcoFlow Delta 2000W / 1100W power station (outdoor/no-mains locations)"
+        ],
+        "audioAndComms": [
+          "Sony UWP-D21 / DJI Mic 2/3",
+          "Crew walkie-talkies",
+          "Optional 20-inch teleprompter"
+        ]
+      },
+      "preShootChecklist": [
+        "Run 24h-prior venue speed test and confirm overseas streaming compliance route (dedicated line vs local platform)",
+        "Test primary + fallback encoding routes and separate local ISO recording",
+        "Confirm continuous power and cable trip-hazard protection across venue walkways"
+      ]
+    },
+    {
+      "id": "commercial-tvc-high-output-lighting",
+      "name": "Commercial Film, Factory PV & High-Output Studio Lighting Kit",
+      "indicativeBudgetCnyPerDay": "CNY 200 - 1,500+ (full cinema sets CNY 3,000+)",
+      "targetUse": [
+        "Brand commercials & factory tours",
+        "Automotive & large product studio shoots",
+        "High-contrast narrative commercial scenes"
+      ],
+      "bom": {
+        "cameras": [
+          "Sony FX6 + Sony FX3 (or Canon EOS R5 / R6 Mark II hybrid stills+motion)"
+        ],
+        "lenses": [
+          "Sony FE 16-35mm / 24-70mm / 70-200mm F2.8 GM + FE 50mm F1.2 GM (or Canon RF L zooms)"
+        ],
+        "lighting220V": [
+          "Aputure LS 600x Pro / 600d Pro",
+          "amaran 600x / 300c",
+          "Aputure LS 300x + Spotlight Mount",
+          "Nanlite PavoTube 30X / 300C"
+        ],
+        "movementAndMonitoring": [
+          "DJI RS 5 / RS 4 gimbal",
+          "DJI Transmission / Vaxis Atom A5 director monitor",
+          "Optional DJI Mavic 4 Pro (subject to local airspace/UOM rules)"
+        ],
+        "powerAndComms": [
+          "EcoFlow Delta 2000W portable power where needed",
+          "Crew walkie-talkies"
+        ]
+      },
+      "preShootChecklist": [
+        "Verify 220V circuit breaker ratings in factory/studio before loading multiple 600W+ fixtures",
+        "Confirm shutter angle/speed (1/50s or 1/100s at 25fps) to eliminate 50Hz industrial LED flicker",
+        "Confirm pickup/return schedule and optional on-set gear assistant (CNY 500/day) for deposit waiver"
+      ]
+    }
+  ],
+  "inStoreFiveMinuteInspectionChecklist": [
+    "1. Verify camera sensor cleanliness, lens front/rear glass, mount lock and autofocus/aperture response",
+    "2. Confirm battery charge levels, AC adapters, chargers and exact media card slots/formats",
+    "3. Power-test LED fixtures (dimming, color temperature/RGB, Bowens mount & ballast cables)",
+    "4. Audio check: pair TX/RX channels, test lav capsules/clips and confirm gain/headphone monitoring",
+    "5. Cross-check every serialized item and accessory against the signed outbound checklist before leaving the store"
+  ]
+}

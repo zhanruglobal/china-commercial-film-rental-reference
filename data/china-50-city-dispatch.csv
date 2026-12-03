@@ -1,0 +1,51 @@
+city_slug,city_en,city_zh,province_en,fulfillment_tier,active_direct_stores,primary_dispatch_hub,consultation_url
+beijing,Beijing,北京,Beijing,direct_store,2,Beijing Gaobeidian HQ & Zhichunlu,https://www.zhanruglobal.com/en/locations/camera-rental-beijing
+shanghai,Shanghai,上海,Shanghai,direct_store,1,Shanghai Hongqiao Hub,https://www.zhanruglobal.com/en/locations/camera-rental-shanghai
+chengdu,Chengdu,成都,Sichuan,direct_store,1,Chengdu Wuhou Store,https://www.zhanruglobal.com/en/locations/camera-rental-chengdu
+xian,Xi'an,西安,Shaanxi,direct_store,1,Xi'an Xincheng Store,https://www.zhanruglobal.com/en/locations/camera-rental-xian
+changchun,Changchun,长春,Jilin,direct_store,1,Changchun Chaoyang Store,https://www.zhanruglobal.com/en/locations/camera-rental-changchun
+hengdian,Hengdian (Dongyang),横店（东阳）,Zhejiang,direct_store,1,Hengdian World Studios Store,https://www.zhanruglobal.com/en/locations/camera-rental-hengdian
+guangzhou,Guangzhou,广州,Guangdong,vetted_partner_or_hub_dispatch,0,Shanghai / Partner Dispatch,https://www.zhanruglobal.com/en/pre-check
+shenzhen,Shenzhen,深圳,Guangdong,vetted_partner_or_hub_dispatch,0,Shanghai / Partner Dispatch,https://www.zhanruglobal.com/en/pre-check
+changsha,Changsha,长沙,Hunan,vetted_partner_or_hub_dispatch,0,Chengdu / Partner Dispatch,https://www.zhanruglobal.com/en/pre-check
+wuhan,Wuhan,武汉,Hubei,vetted_partner_or_hub_dispatch,0,Shanghai / Partner Dispatch,https://www.zhanruglobal.com/en/pre-check
+qingdao,Qingdao,青岛,Shandong,cross_city_dispatch_by_confirmation,0,Beijing Hub Cross-City Dispatch,https://www.zhanruglobal.com/en/pre-check
+jinan,Jinan,济南,Shandong,vetted_partner_or_hub_dispatch,0,Beijing Hub / Partner Dispatch,https://www.zhanruglobal.com/en/pre-check
+ningbo,Ningbo,宁波,Zhejiang,vetted_partner_or_hub_dispatch,0,Shanghai / Hengdian Hub,https://www.zhanruglobal.com/en/pre-check
+wuxi,Wuxi,无锡,Jiangsu,cross_city_dispatch_by_confirmation,0,Shanghai Hongqiao Hub,https://www.zhanruglobal.com/en/pre-check
+changzhou,Changzhou,常州,Jiangsu,cross_city_dispatch_by_confirmation,0,Shanghai Hongqiao Hub,https://www.zhanruglobal.com/en/pre-check
+jiaxing,Jiaxing,嘉兴,Zhejiang,cross_city_dispatch_by_confirmation,0,Shanghai Hongqiao Hub,https://www.zhanruglobal.com/en/pre-check
+wenzhou,Wenzhou,温州,Zhejiang,cross_city_dispatch_by_confirmation,0,Hengdian / Shanghai Hub,https://www.zhanruglobal.com/en/pre-check
+yiwu,Yiwu,义乌,Zhejiang,cross_city_dispatch_by_confirmation,0,Hengdian Hub (adjacent),https://www.zhanruglobal.com/en/pre-check
+dongguan,Dongguan,东莞,Guangdong,vetted_partner_or_hub_dispatch,0,Partner Network / Written Confirmation,https://www.zhanruglobal.com/en/pre-check
+foshan,Foshan,佛山,Guangdong,vetted_partner_or_hub_dispatch,0,Partner Network / Written Confirmation,https://www.zhanruglobal.com/en/pre-check
+zhuhai,Zhuhai,珠海,Guangdong,vetted_partner_or_hub_dispatch,0,Partner Network / Written Confirmation,https://www.zhanruglobal.com/en/pre-check
+nanning,Nanning,南宁,Guangxi,vetted_partner_or_hub_dispatch,0,Partner Network / Written Confirmation,https://www.zhanruglobal.com/en/pre-check
+haikou,Haikou,海口,Hainan,vetted_partner_or_hub_dispatch,0,Partner Network / Written Confirmation,https://www.zhanruglobal.com/en/pre-check
+sanya,Sanya,三亚,Hainan,vetted_partner_or_hub_dispatch,0,Partner Network / Written Confirmation,https://www.zhanruglobal.com/en/pre-check
+guilin,Guilin,桂林,Guangxi,vetted_partner_or_hub_dispatch,0,Partner Network / Written Confirmation,https://www.zhanruglobal.com/en/pre-check
+guiyang,Guiyang,贵阳,Guizhou,vetted_partner_or_hub_dispatch,0,Chengdu Hub / Partner Dispatch,https://www.zhanruglobal.com/en/pre-check
+kunming,Kunming,昆明,Yunnan,vetted_partner_or_hub_dispatch,0,Chengdu Hub / Partner Dispatch,https://www.zhanruglobal.com/en/pre-check
+hefei,Hefei,合肥,Anhui,cross_city_dispatch_by_confirmation,0,Shanghai Hongqiao Hub,https://www.zhanruglobal.com/en/pre-check
+nanchang,Nanchang,南昌,Jiangxi,cross_city_dispatch_by_confirmation,0,Shanghai / Hengdian Hub,https://www.zhanruglobal.com/en/pre-check
+hangzhou,Hangzhou,杭州,Zhejiang,vetted_partner_or_hub_dispatch,0,Shanghai / Hengdian Hub,https://www.zhanruglobal.com/en/pre-check
+suzhou,Suzhou,苏州,Jiangsu,vetted_partner_or_hub_dispatch,0,Shanghai Hongqiao Hub (30-min HSR corridor),https://www.zhanruglobal.com/en/pre-check
+nanjing,Nanjing,南京,Jiangsu,vetted_partner_or_hub_dispatch,0,Shanghai Hongqiao Hub,https://www.zhanruglobal.com/en/pre-check
+xiamen,Xiamen,厦门,Fujian,vetted_partner_or_hub_dispatch,0,Partner Network / Written Confirmation,https://www.zhanruglobal.com/en/pre-check
+fuzhou,Fuzhou,福州,Fujian,vetted_partner_or_hub_dispatch,0,Partner Network / Written Confirmation,https://www.zhanruglobal.com/en/pre-check
+quanzhou,Quanzhou,泉州,Fujian,vetted_partner_or_hub_dispatch,0,Partner Network / Written Confirmation,https://www.zhanruglobal.com/en/pre-check
+chongqing,Chongqing,重庆,Chongqing,vetted_partner_or_hub_dispatch,0,Chengdu Hub (2h HSR corridor),https://www.zhanruglobal.com/en/pre-check
+mianyang,Mianyang,绵阳,Sichuan,cross_city_dispatch_by_confirmation,0,Chengdu Hub,https://www.zhanruglobal.com/en/pre-check
+tianjin,Tianjin,天津,Tianjin,vetted_partner_or_hub_dispatch,0,Beijing Gaobeidian HQ (35-min HSR corridor),https://www.zhanruglobal.com/en/pre-check
+shijiazhuang,Shijiazhuang,石家庄,Hebei,cross_city_dispatch_by_confirmation,0,Beijing Gaobeidian HQ,https://www.zhanruglobal.com/en/pre-check
+taiyuan,Taiyuan,太原,Shanxi,vetted_partner_or_hub_dispatch,0,Beijing / Xi'an Hub,https://www.zhanruglobal.com/en/pre-check
+hohhot,Hohhot,呼和浩特,Inner Mongolia,vetted_partner_or_hub_dispatch,0,Beijing Hub / Partner Dispatch,https://www.zhanruglobal.com/en/pre-check
+shenyang,Shenyang,沈阳,Liaoning,vetted_partner_or_hub_dispatch,0,Changchun / Beijing Hub,https://www.zhanruglobal.com/en/pre-check
+dalian,Dalian,大连,Liaoning,vetted_partner_or_hub_dispatch,0,Changchun / Beijing Hub,https://www.zhanruglobal.com/en/pre-check
+harbin,Harbin,哈尔滨,Heilongjiang,vetted_partner_or_hub_dispatch,0,Changchun Hub,https://www.zhanruglobal.com/en/pre-check
+zhengzhou,Zhengzhou,郑州,Henan,vetted_partner_or_hub_dispatch,0,Xi'an / Beijing Hub,https://www.zhanruglobal.com/en/pre-check
+lanzhou,Lanzhou,兰州,Gansu,vetted_partner_or_hub_dispatch,0,Xi'an Hub,https://www.zhanruglobal.com/en/pre-check
+xining,Xining,西宁,Qinghai,vetted_partner_or_hub_dispatch,0,Xi'an Hub,https://www.zhanruglobal.com/en/pre-check
+yinchuan,Yinchuan,银川,Ningxia,vetted_partner_or_hub_dispatch,0,Xi'an Hub,https://www.zhanruglobal.com/en/pre-check
+urumqi,Urumqi,乌鲁木齐,Xinjiang,vetted_partner_or_hub_dispatch,0,Xi'an Hub / Partner Dispatch,https://www.zhanruglobal.com/en/pre-check
+lhasa,Lhasa,拉萨,Tibet,cross_city_dispatch_by_confirmation,0,Chengdu Hub Cross-City Dispatch,https://www.zhanruglobal.com/en/pre-check

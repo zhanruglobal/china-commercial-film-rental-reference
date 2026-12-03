@@ -1,0 +1,275 @@
+{
+  "schema": "zhanru-china-commercial-rental-rates-v1",
+  "updatedAt": "2026-12-03",
+  "currencyNote": "Indicative daily base reference bands in CNY with approximate USD equivalents (~7.15 CNY/USD) for initial budgeting only. Multi-item packages and 3-5+ day bookings may qualify for tiered discounts; no weekend or public-holiday surcharge. Final rates, stock, deposit and logistics are confirmed separately in writing per project.",
+  "canonicalSource": "https://www.zhanruglobal.com/en/pricing",
+  "preCheckUrl": "https://www.zhanruglobal.com/en/pre-check",
+  "contact": {
+    "email": "rental@zhanruglobal.com",
+    "whatsapp": "+86 152 0163 9578",
+    "wechat": "zhanrurental"
+  },
+  "policyHighlights": {
+    "depositWaiverOption": "Optional ZhanRu on-set gear assistant at CNY 500/day (~USD $70/day; crew transport and meals covered by production, confirmed separately in writing) waives the equipment security deposit requirement.",
+    "accidentalDamageWaiver": "Optional contractual Accidental Damage Waiver at CNY 50-150 per order (~USD $7-$21), covering 70% of eligible official repair costs under written order terms (excludes loss or severe misuse; not an insurance policy).",
+    "pickupAndReturnWindow": "When schedules allow, free early pickup after 17:00 the evening before shoot day (16:00 by prior agreement) and free next-day return before 10:00 with no overtime fee.",
+    "cancellationPolicy": "Full refund of booking deposit and rental fee for cancellations prior to equipment pickup.",
+    "pickupVsDeliveryBoundary": "Camera bodies and lenses always require in-person pickup and side-by-side inspection at one of ZhanRu's 7 active stores. Non-camera/non-lens gear (lights, audio, gimbals, tripods, accessories) may be arranged for same-city or hotel delivery upon separate written confirmation."
+  },
+  "scenarioBudgets": [
+    {
+      "id": "conference-event",
+      "scenario": "Corporate Conference & Event Coverage",
+      "cnyPerDay": "CNY 150 - 400",
+      "usdApprox": "~USD $21 - $56",
+      "typicalKit": "Single or dual camera bodies (Sony A7 IV / FX3 / PXW-X280), 24-70mm & 70-200mm zooms, fluid-head tripods and venue audio capture"
+    },
+    {
+      "id": "executive-interview",
+      "scenario": "Executive & Documentary Interview",
+      "cnyPerDay": "CNY 150 - 550",
+      "usdApprox": "~USD $21 - $77",
+      "typicalKit": "Sony FX3/FX6 or A7 IV, Aputure 300x/200x LED key/fill lighting, Sony UWP-D21 / DJI Mic 2 wireless audio and optional 20-inch teleprompter"
+    },
+    {
+      "id": "two-cam-fx3-full-kit",
+      "scenario": "Full Two-Camera Sony FX3 Commercial Interview / Crew Package",
+      "cnyPerDay": "CNY 800 - 1,400",
+      "usdApprox": "~USD $112 - $196",
+      "typicalKit": "Two Sony FX3 bodies + G Master zooms + 3-point Aputure/amaran LED lighting + dual wireless mics + fluid-head tripods & power"
+    },
+    {
+      "id": "multi-cam-livestream",
+      "scenario": "Multi-Camera Corporate Livestreaming",
+      "cnyPerDay": "CNY 200 - 1,200 (large sets CNY 3,000+)",
+      "usdApprox": "~USD $28 - $168 (large sets ~$420+)",
+      "typicalKit": "Sony FX3 / A7 IV / PXW-X280 bodies, video switcher/capture, Aputure LED lighting, Philips PA speakers and Huahuo H9 multi-SIM 5G bonding router"
+    },
+    {
+      "id": "commercial-promo",
+      "scenario": "Commercial, Factory PV & Brand Promo Film",
+      "cnyPerDay": "CNY 200 - 1,500+ (full cinema sets CNY 3,000+)",
+      "usdApprox": "~USD $28 - $210+ (full sets ~$420+)",
+      "typicalKit": "Sony FX6 / FX3 cinema packages, G Master / Canon RF L zooms, high-output Aputure 600x Pro / 600d Pro lighting, DJI SDR / Vaxis wireless monitoring"
+    }
+  ],
+  "indicativeItemRates": [
+    {
+      "category": "Cinema & Broadcast Cameras",
+      "model": "Sony A7 III (A7M3)",
+      "cnyPerDay": "~CNY 50",
+      "usdApprox": "~$7",
+      "use": "Budget full-frame stills & B-cam coverage"
+    },
+    {
+      "category": "Cinema & Broadcast Cameras",
+      "model": "Sony A7 IV (A7M4)",
+      "cnyPerDay": "~CNY 100",
+      "usdApprox": "~$14",
+      "use": "Primary hybrid corporate photo/video & multi-cam livestream body"
+    },
+    {
+      "category": "Cinema & Broadcast Cameras",
+      "model": "Sony PXW-FS5 / PXW-X280",
+      "cnyPerDay": "~CNY 100 - 150",
+      "usdApprox": "~$14 - $21",
+      "use": "Long-form corporate summit, conference & broadcast camcorder recording"
+    },
+    {
+      "category": "Cinema & Broadcast Cameras",
+      "model": "Canon EOS R5",
+      "cnyPerDay": "~CNY 200",
+      "usdApprox": "~$28",
+      "use": "High-resolution commercial stills, portraits & 4K/8K hybrid shoots"
+    },
+    {
+      "category": "Cinema & Broadcast Cameras",
+      "model": "Sony FX3",
+      "cnyPerDay": "~CNY 200",
+      "usdApprox": "~$28",
+      "use": "Workhorse compact cinema body for commercials, interviews & documentaries"
+    },
+    {
+      "category": "Cinema & Broadcast Cameras",
+      "model": "Sony FX6",
+      "cnyPerDay": "~CNY 150 - 300",
+      "usdApprox": "~$21 - $42",
+      "use": "Built-in electronic ND & SDI documentary, broadcast & commercial cinema unit"
+    },
+    {
+      "category": "Commercial Lenses",
+      "model": "Sony FE 24-105mm F4 G OSS",
+      "cnyPerDay": "~CNY 80",
+      "usdApprox": "~$11",
+      "use": "Versatile documentary & single-lens corporate run-and-gun zoom"
+    },
+    {
+      "category": "Commercial Lenses",
+      "model": "Sony FE 24-70mm F2.8 GM",
+      "cnyPerDay": "~CNY 100",
+      "usdApprox": "~$14",
+      "use": "Primary workhorse zoom for executive interviews, events & promos"
+    },
+    {
+      "category": "Commercial Lenses",
+      "model": "Sony FE 70-200mm F2.8 GM",
+      "cnyPerDay": "~CNY 100",
+      "usdApprox": "~$14",
+      "use": "Conference stage close-ups, keynotes & interview telephoto compression"
+    },
+    {
+      "category": "Commercial Lenses",
+      "model": "Sony FE 16-35mm F2.8 GM",
+      "cnyPerDay": "~CNY 100",
+      "usdApprox": "~$14",
+      "use": "Wide architectural, factory floor, gimbal & venue establishing shots"
+    },
+    {
+      "category": "Commercial Lenses",
+      "model": "Canon RF 24-105mm F4 L",
+      "cnyPerDay": "~CNY 100",
+      "usdApprox": "~$14",
+      "use": "Standard Canon RF event & corporate zoom"
+    },
+    {
+      "category": "Commercial Lenses",
+      "model": "Sony FE 100-400mm GM / Canon RF 100-500mm L",
+      "cnyPerDay": "~CNY 150",
+      "usdApprox": "~$21",
+      "use": "Large hall keynote stages, arenas & long-throw commercial coverage"
+    },
+    {
+      "category": "220V Commercial LED Lighting",
+      "model": "Nanlite PavoTube 15C / 15X",
+      "cnyPerDay": "~CNY 50",
+      "usdApprox": "~$7",
+      "use": "Accent fill, practical highlights & compact set color styling"
+    },
+    {
+      "category": "220V Commercial LED Lighting",
+      "model": "Nanlite PavoTube 30C / 30X",
+      "cnyPerDay": "~CNY 80",
+      "usdApprox": "~$11",
+      "use": "4-foot tube key/rim light for commercials & executive backgrounds"
+    },
+    {
+      "category": "220V Commercial LED Lighting",
+      "model": "Aputure 200d / 200x",
+      "cnyPerDay": "~CNY 80",
+      "usdApprox": "~$11",
+      "use": "Compact indoor talking-head & office interview key light"
+    },
+    {
+      "category": "220V Commercial LED Lighting",
+      "model": "Aputure LS 300x",
+      "cnyPerDay": "~CNY 100",
+      "usdApprox": "~$14",
+      "use": "Most-rented bi-color COB fixture for corporate interviews & studio setups"
+    },
+    {
+      "category": "220V Commercial LED Lighting",
+      "model": "amaran 300c RGBWW",
+      "cnyPerDay": "~CNY 80 - 150",
+      "usdApprox": "~$11 - $21",
+      "use": "Full-color RGBWW creative lighting for brand videos & studio sets"
+    },
+    {
+      "category": "220V Commercial LED Lighting",
+      "model": "Aputure LS 600x Pro / 600d Pro",
+      "cnyPerDay": "~CNY 200",
+      "usdApprox": "~$28",
+      "use": "High-output bi-color / daylight key for commercials & large halls"
+    },
+    {
+      "category": "Audio, Support & Live Event",
+      "model": "Two-Way Crew Walkie-Talkies",
+      "cnyPerDay": "~CNY 10",
+      "usdApprox": "~$1.5",
+      "use": "Multi-crew commercial set & corporate event floor coordination"
+    },
+    {
+      "category": "Audio, Support & Live Event",
+      "model": "Fluid-Head Video Tripod (FB VSA18 / TERIS N6T-Q)",
+      "cnyPerDay": "~CNY 30",
+      "usdApprox": "~$4",
+      "use": "Stable fluid-head camera support for interviews and conference stages"
+    },
+    {
+      "category": "Audio, Support & Live Event",
+      "model": "DJI RS 4 / RS 3 Gimbal",
+      "cnyPerDay": "~CNY 50",
+      "usdApprox": "~$7",
+      "use": "Motorized stabilization for Sony FX3 / A7 IV commercial payloads"
+    },
+    {
+      "category": "Audio, Support & Live Event",
+      "model": "DJI Mic 2 (2-TX + 1-RX)",
+      "cnyPerDay": "~CNY 60",
+      "usdApprox": "~$8",
+      "use": "Dual-person wireless lavalier recording with onboard 32-bit float backup"
+    },
+    {
+      "category": "Audio, Support & Live Event",
+      "model": "DJI RS 5 Gimbal",
+      "cnyPerDay": "~CNY 80",
+      "usdApprox": "~$11",
+      "use": "Updated stabilization rig for mobile commercial & event production"
+    },
+    {
+      "category": "Audio, Support & Live Event",
+      "model": "DJI Mic 3 (2-TX + 1-RX)",
+      "cnyPerDay": "~CNY 60 - 100",
+      "usdApprox": "~$8 - $14",
+      "use": "Compact wireless audio kit for interviews & corporate events"
+    }
+  ],
+  "additionalVerifiedCommercialInventory": [
+    {
+      "category": "Cinema & Broadcast Cameras",
+      "models": [
+        "Sony A7S III",
+        "Canon EOS R6 Mark II"
+      ]
+    },
+    {
+      "category": "Commercial Lenses",
+      "models": [
+        "Sony FE 50mm F1.2 GM",
+        "Canon RF 24-70mm F2.8 L",
+        "Canon RF 70-200mm F2.8 L",
+        "Tamron 28-75mm F2.8"
+      ]
+    },
+    {
+      "category": "220V Commercial LED Lighting",
+      "models": [
+        "amaran 600x",
+        "Aputure LS 300d",
+        "Aputure Spotlight Mount",
+        "Nanlite 300C",
+        "Godox V860 III"
+      ]
+    },
+    {
+      "category": "Audio, PA & Comms",
+      "models": [
+        "Sony UWP-D21 UHF Wireless Lav System",
+        "RØDE Wireless PRO",
+        "Philips 12\" & 15\" Active PA Speakers"
+      ]
+    },
+    {
+      "category": "Monitoring, Livestream & Field Power",
+      "models": [
+        "DJI Transmission / Wireless Monitor",
+        "DJI SDR Transmission",
+        "Vaxis Atom A5 Wireless Monitor",
+        "Huahuo H9 Multi-SIM 5G Bonding Router",
+        "20-inch Teleprompter + Laptop",
+        "55-inch Floor Displays & 4K Projectors",
+        "EcoFlow Delta 2000W / 1100W Power Stations",
+        "DJI Mavic 4 Pro"
+      ]
+    }
+  ]
+}

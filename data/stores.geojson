@@ -1,0 +1,243 @@
+{
+  "type": "FeatureCollection",
+  "name": "ZhanRu Film Equipment Rental - 7 Active Direct Stores in China",
+  "metadata": {
+    "updatedAt": "2026-12-03",
+    "activeDirectStoreCount": 7,
+    "physicalStoreMarkets": 6,
+    "totalChinaServiceMarkets": 50,
+    "canonicalUrl": "https://www.zhanruglobal.com/en/locations",
+    "unifiedInternationalPhone": "+86 152 0163 9578",
+    "officialEmail": "rental@zhanruglobal.com",
+    "closedFormerStoresNotice": [
+      "Former Beijing West Railway Station Store (CLOSED - no longer active)",
+      "Former Beijing Chongwenmen Store (CLOSED - no longer active)",
+      "Former Shanghai East Nanjing Road Store (CLOSED - no longer active)",
+      "Former Shanghai Minhang District Store (CLOSED - no longer active)"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "beijing-gaobeidian",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.50973,
+          39.907508
+        ]
+      },
+      "properties": {
+        "store_id": "beijing-gaobeidian",
+        "name_en": "ZhanRu Beijing Gaobeidian Store (HQ)",
+        "name_zh": "北京高碑店店（总部）",
+        "status": "active_direct_store",
+        "role": "Headquarters & North China Commercial Hub",
+        "city": "Beijing",
+        "province": "Beijing",
+        "district": "Chaoyang District",
+        "postal_code": "100124",
+        "address_en": "Street-front Unit A41-2, Room 101, 1F, No. 2, Building 41, Zone 3, Gaobeidian Village, Chaoyang District, Beijing 100124, China",
+        "opening_hours": "Mo-Su 09:00-24:00",
+        "phone_whatsapp": "+86 152 0163 9578",
+        "email": "rental@zhanruglobal.com",
+        "wechat": "zhanrurental",
+        "landing_url": "https://www.zhanruglobal.com/en/locations/camera-rental-beijing",
+        "openstreetmap_node": "https://www.openstreetmap.org/node/14443149023",
+        "foursquare_venue": "https://app.foursquare.com/share/venue/6b10eb6c0b20401ef2e73149?lang=en",
+        "yandex_maps": "https://yandex.com/maps/?ol=biz&oid=199016126643",
+        "wikidata_brand": "https://www.wikidata.org/wiki/Q142358728"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beijing-zhichunlu",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.332547,
+          39.978577
+        ]
+      },
+      "properties": {
+        "store_id": "beijing-zhichunlu",
+        "name_en": "ZhanRu Beijing Zhichunlu Store",
+        "name_zh": "北京知春路店",
+        "status": "active_direct_store",
+        "role": "Haidian Tech Corridor & Corporate Interview Hub",
+        "city": "Beijing",
+        "province": "Beijing",
+        "district": "Haidian District",
+        "postal_code": "100086",
+        "address_en": "Room 210, 2F, Building 13, Luozhuang Xili, Zhichun Road, Haidian District, Beijing 100086, China",
+        "opening_hours": "Mo-Su 09:00-20:00",
+        "phone_whatsapp": "+86 152 0163 9578",
+        "email": "rental@zhanruglobal.com",
+        "wechat": "zhanrurental",
+        "landing_url": "https://www.zhanruglobal.com/en/locations/camera-rental-beijing",
+        "openstreetmap_node": "https://www.openstreetmap.org/node/14443151239",
+        "foursquare_venue": "https://app.foursquare.com/share/venue/6b10ecd90b20401ef2e78154?lang=en",
+        "yandex_maps": "https://yandex.com/maps/?ol=biz&oid=37398926167",
+        "wikidata_brand": "https://www.wikidata.org/wiki/Q142358728"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "shanghai-hongqiao",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.299223,
+          31.193697
+        ]
+      },
+      "properties": {
+        "store_id": "shanghai-hongqiao",
+        "name_en": "ZhanRu Shanghai Store (Hongqiao Hub)",
+        "name_zh": "上海店（虹桥商务区）",
+        "status": "active_direct_store",
+        "role": "East China & Yangtze River Delta Commercial Hub (adjacent to NECC & Hongqiao Rail/Air)",
+        "city": "Shanghai",
+        "province": "Shanghai",
+        "district": "Qingpu District",
+        "postal_code": "201702",
+        "address_en": "Room 305, Building B, Hongqiao World Center, No. 98 Huizhuo Road, Xujing Town, Qingpu District, Shanghai 201702, China",
+        "opening_hours": "Mo-Su 09:00-22:00",
+        "phone_whatsapp": "+86 152 0163 9578",
+        "email": "rental@zhanruglobal.com",
+        "wechat": "zhanrurental",
+        "landing_url": "https://www.zhanruglobal.com/en/locations/camera-rental-shanghai",
+        "openstreetmap_node": "https://www.openstreetmap.org/node/14443178007",
+        "foursquare_venue": "https://app.foursquare.com/share/venue/6b10eedb3d69bb0bc1fe7c95?lang=en",
+        "yandex_maps": "https://yandex.com/maps/?ol=biz&oid=72614510120",
+        "wikidata_brand": "https://www.wikidata.org/wiki/Q142358728"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "chengdu",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.079273,
+          30.634516
+        ]
+      },
+      "properties": {
+        "store_id": "chengdu",
+        "name_en": "ZhanRu Chengdu Store",
+        "name_zh": "成都店",
+        "status": "active_direct_store",
+        "role": "Southwest China Commercial & Documentary Hub",
+        "city": "Chengdu",
+        "province": "Sichuan",
+        "district": "Wuhou District",
+        "postal_code": "610065",
+        "address_en": "No. 40 Annex, No. 6 Kehua Street, Wangjiang Road Subdistrict, Wuhou District, Chengdu, Sichuan 610065, China",
+        "opening_hours": "Mo-Su 09:00-22:00",
+        "phone_whatsapp": "+86 152 0163 9578",
+        "email": "rental@zhanruglobal.com",
+        "wechat": "zhanrurental",
+        "landing_url": "https://www.zhanruglobal.com/en/locations/camera-rental-chengdu",
+        "openstreetmap_node": "https://www.openstreetmap.org/node/14443189909",
+        "foursquare_venue": "https://app.foursquare.com/share/venue/6b10ef4d8c82827321249878?lang=en",
+        "yandex_maps": "https://yandex.com/maps/?ol=biz&oid=77657994994",
+        "wikidata_brand": "https://www.wikidata.org/wiki/Q142358728"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "xian",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.952313,
+          34.270563
+        ]
+      },
+      "properties": {
+        "store_id": "xian",
+        "name_en": "ZhanRu Xi'an Store",
+        "name_zh": "西安店",
+        "status": "active_direct_store",
+        "role": "Northwest China Documentary, Heritage & Corporate Hub",
+        "city": "Xi'an",
+        "province": "Shaanxi",
+        "district": "Xincheng District",
+        "postal_code": "710004",
+        "address_en": "No. 060 Minleyuan Culture Street, Xincheng District, Xi'an, Shaanxi 710004, China",
+        "opening_hours": "Mo-Su 09:00-22:00",
+        "phone_whatsapp": "+86 152 0163 9578",
+        "email": "rental@zhanruglobal.com",
+        "wechat": "zhanrurental",
+        "landing_url": "https://www.zhanruglobal.com/en/locations/camera-rental-xian",
+        "openstreetmap_node": "https://www.openstreetmap.org/node/14443189703",
+        "foursquare_venue": "https://app.foursquare.com/share/venue/6b10efd6da0a41472c0f8635?lang=en",
+        "yandex_maps": "https://yandex.com/maps/?ol=biz&oid=118546221480",
+        "wikidata_brand": "https://www.wikidata.org/wiki/Q142358728"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "changchun",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.324481,
+          43.881282
+        ]
+      },
+      "properties": {
+        "store_id": "changchun",
+        "name_en": "ZhanRu Changchun Store",
+        "name_zh": "长春店",
+        "status": "active_direct_store",
+        "role": "Northeast China Automotive, Industrial & Summit Hub",
+        "city": "Changchun",
+        "province": "Jilin",
+        "district": "Chaoyang District",
+        "postal_code": "130012",
+        "address_en": "Street-front Unit 102, Building 1, Shiji Xinyuan, East of Kaiyun Street, Chaoyang District, Changchun, Jilin 130012, China",
+        "opening_hours": "Mo-Su 09:00-22:00",
+        "phone_whatsapp": "+86 152 0163 9578",
+        "email": "rental@zhanruglobal.com",
+        "wechat": "zhanrurental",
+        "landing_url": "https://www.zhanruglobal.com/en/locations/camera-rental-changchun",
+        "openstreetmap_node": "https://www.openstreetmap.org/node/14443117788",
+        "foursquare_venue": "https://app.foursquare.com/share/venue/6b10f0593e91e230eedce0b1?lang=en",
+        "wikidata_brand": "https://www.wikidata.org/wiki/Q142358728"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hengdian",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.220573,
+          29.164946
+        ]
+      },
+      "properties": {
+        "store_id": "hengdian",
+        "name_en": "ZhanRu Hengdian World Studios Store",
+        "name_zh": "横店店",
+        "status": "active_direct_store",
+        "role": "Hengdian Studio Commercial, Drama & Location Support Hub",
+        "city": "Dongyang (Hengdian)",
+        "province": "Zhejiang",
+        "district": "Hengdian Town",
+        "postal_code": "322118",
+        "address_en": "No. 49 Jiangnan 2nd Road, Hengdian Town, Dongyang, Jinhua, Zhejiang 322118, China",
+        "opening_hours": "Mo-Su 09:00-22:00",
+        "phone_whatsapp": "+86 152 0163 9578",
+        "email": "rental@zhanruglobal.com",
+        "wechat": "zhanrurental",
+        "landing_url": "https://www.zhanruglobal.com/en/locations/camera-rental-hengdian",
+        "openstreetmap_node": "https://www.openstreetmap.org/node/14443188746",
+        "foursquare_venue": "https://app.foursquare.com/share/venue/6b10f0e6a2039c5a1a5b24d6?lang=en",
+        "wikidata_brand": "https://www.wikidata.org/wiki/Q142358728"
+      }
+    }
+  ]
+}
